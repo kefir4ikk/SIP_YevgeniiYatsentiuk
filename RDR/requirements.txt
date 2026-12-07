@@ -1,0 +1,9 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+opencv-python>=4.8
+Pillow>=10.0
+# необов'язково: порівняльне розпізнавання (потрібен ще й сам Tesseract OCR, див. README)
+pytesseract>=0.3.10
+# для ноутбука демонстрації
+jupyterlab>=4.0
